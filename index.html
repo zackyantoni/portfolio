@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zacky Antoni — catatan belajar</title>
+<meta name="description" content="Catatan belajar Zacky Antoni, mahasiswa Teknik Informatika di Kediri. Apa yang sudah dilewati, sedang dikerjakan, dan berikutnya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#ffffff;
+    --ink:#1a1d23;
+    --muted:#70757e;
+    --rule:#e8e9ed;
+    --mark:#ffe483;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Archivo",system-ui,-apple-system,sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    font-weight:400;
+  }
+  .wrap{max-width:660px;margin:0 auto;padding:0 24px}
+
+  a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule);transition:border-color .15s}
+  a:hover{border-bottom-color:var(--ink)}
+  a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:2px}
+
+  /* ---- masthead ---- */
+  .masthead{padding:40px 0 0;font-size:15px;font-weight:500;letter-spacing:-.01em}
+
+  /* ---- hero ---- */
+  .hero{padding:72px 0 80px}
+  .hero h1{
+    margin:0 0 28px;
+    font-size:clamp(2.4rem,7vw,3.9rem);
+    font-weight:600;
+    letter-spacing:-.035em;
+    line-height:1.04;
+  }
+  .mark{
+    position:relative;
+    display:inline;
+    background-image:linear-gradient(transparent 56%,var(--mark) 56%,var(--mark) 93%,transparent 93%);
+    background-repeat:no-repeat;
+    background-size:0% 100%;
+    padding:0 .08em;
+    animation:draw .75s cubic-bezier(.4,0,.2,1) .35s forwards;
+  }
+  @keyframes draw{to{background-size:100% 100%}}
+  .hero p{margin:0 0 24px;max-width:52ch;color:var(--ink)}
+  .stamp{font-size:14px;color:var(--muted)}
+
+  /* ---- sections ---- */
+  section{padding:48px 0;border-top:1px solid var(--rule)}
+  h2{
+    margin:0 0 32px;
+    font-size:1rem;
+    font-weight:600;
+    letter-spacing:-.005em;
+    color:var(--muted);
+  }
+
+  /* ---- log entries ---- */
+  .entry{display:grid;grid-template-columns:104px 1fr;gap:20px;padding-bottom:28px}
+  .entry:last-child{padding-bottom:0}
+  .when{font-size:14px;color:var(--muted);padding-top:3px}
+  .what h3{margin:0 0 4px;font-size:1.0625rem;font-weight:600;letter-spacing:-.01em}
+  .what p{margin:0;color:var(--muted);max-width:46ch}
+
+  /* ---- project ---- */
+  .project h3{margin:0 0 8px;font-size:1.375rem;font-weight:600;letter-spacing:-.02em}
+  .project p{margin:0 0 16px;max-width:52ch}
+  .facts{margin:0;padding:0;list-style:none;font-size:14px;color:var(--muted)}
+  .facts li{padding:7px 0;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;gap:16px}
+  .facts li:last-child{border-bottom:0}
+  .facts b{font-weight:500;color:var(--ink)}
+  .links{margin-top:20px;font-size:15px}
+
+  /* ---- plain blocks ---- */
+  .block p{margin:0 0 14px;max-width:52ch}
+  .block p:last-child{margin-bottom:0}
+
+  footer{padding:40px 0 64px;border-top:1px solid var(--rule);font-size:14px;color:var(--muted)}
+
+  @media (max-width:560px){
+    body{font-size:16px}
+    .hero{padding:56px 0 64px}
+    section{padding:40px 0}
+    .entry{grid-template-columns:1fr;gap:4px}
+    .when{padding-top:0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .mark{animation:none;background-size:100% 100%}
+    *{transition:none!important}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <div class="masthead">Zacky Antoni</div>
+
+  <header class="hero">
+    <h1>Sedang belajar <span class="mark">HTML dan CSS</span></h1>
+    <p>Mahasiswa Teknik Informatika di Universitas Nusantara PGRI Kediri, lulusan SMK jurusan Teknik Komputer dan Jaringan.</p>
+    <p>Halaman ini catatan belajar saya: apa yang sudah dilewati, apa yang sedang dikerjakan, dan apa yang berikutnya. Saya menulisnya terbuka supaya bisa melihat sendiri sejauh mana sudah berjalan.</p>
+    <p class="stamp">Diperbarui 1 Desember 2026</p>
+  </header>
+
+  <section>
+    <h2>Perjalanan</h2>
+
+    <div class="entry">
+      <div class="when">Sekarang</div>
+      <div class="what">
+        <h3>Teknik Informatika, UNP Kediri</h3>
+        <p>Semester pertama. Mata kuliah yang sedang berjalan antara lain Algoritma dan Pemrograman, Matematika Diskrit, dan Kalkulus.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Sebelum itu</div>
+      <div class="what">
+        <h3>Python, belajar sendiri</h3>
+        <p>Menyelesaikan kursus dasar sampai episode 73, lalu mencoba membangun aplikasi sendiri dari nol.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Sebelum itu</div>
+      <div class="what">
+        <h3>Magang di PT Telkom Akses Kediri</h3>
+        <p>Administrasi gudang. Pertama kali melihat bagaimana pekerjaan kantor benar-benar berjalan.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Awalnya</div>
+      <div class="what">
+        <h3>SMK Teknik Komputer dan Jaringan</h3>
+        <p>Jaringan, perangkat keras, dan sistem operasi. Dasar yang masih kepakai sampai sekarang.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="project">
+    <h2>Yang sudah dibuat</h2>
+    <h3>CRUD Perpustakaan</h3>
+    <p>Aplikasi pengelolaan data buku yang berjalan di terminal: menambah, membaca, mengubah, dan menghapus data. Dibangun sambil mengikuti materi kursus Python yang saya ambil, di bagian akhir.</p>
+    <p>Yang membedakannya dari latihan-latihan sebelumnya: ini program pertama yang saya tulis terpecah jadi beberapa file, bukan satu file panjang. Penyimpanan data, logika operasi, dan tampilan ditaruh terpisah, masing-masing dengan satu tanggung jawab.</p>
+    <ul class="facts">
+      <li><span>Bahasa</span> <b>Python</b></li>
+      <li><span>Jumlah file</span> <b>5</b></li>
+      <li><span>Baris kode</span> <b>299</b></li>
+    </ul>
+    <p class="links"><a href="https://github.com/zackyantoni/library-crud">Lihat kodenya di GitHub</a></p>
+  </section>
+
+  <section class="block">
+    <h2>Sedang jalan</h2>
+    <p><b>STACK 2026</b> — hackathon yang diadakan GDGoC ITB. Tim kami berempat, dan saya kebagian bagian presentasi dalam bahasa Inggris. Ini kompetisi coding pertama saya.</p>
+  </section>
+
+  <section class="block">
+    <h2>Berikutnya</h2>
+    <p>JavaScript, setelah HTML dan CSS terasa cukup kuat. Setelah itu baru saya lihat lagi arah mana yang mau diambil.</p>
+  </section>
+
+  <section class="block">
+    <h2>Kontak</h2>
+    <p><a href="mailto:zacky.zackk2018@gmail.com">zacky.zackk2018@gmail.com</a><br>
+    <a href="https://github.com/zackyantoni">github.com/zackyantoni</a></p>
+  </section>
+
+  <footer>
+    Ditulis dengan HTML dan CSS, tanpa framework. Kodenya terbuka di GitHub.
+  </footer>
+
+</div>
+</body>
+</html>
